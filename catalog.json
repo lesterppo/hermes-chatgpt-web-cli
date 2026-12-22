@@ -1,0 +1,2506 @@
+{
+ "source": "chatgpt.com JS bundles (Request.safe* client, base /backend-api)",
+ "count": 426,
+ "operations": [
+  {
+   "method": "GET",
+   "path": "/backend-api/accounts/logout-impact",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/accounts/mfa_info",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/accounts/optimized/check",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/accounts/restrictions",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/accounts/restrictions/notice",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/accounts/send_add_credits_nudge_email",
+   "path_params": []
+  },
+  {
+   "method": "PATCH",
+   "path": "/backend-api/accounts/users/name",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/accounts/verified_access",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/accounts/warnings/notice",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/accounts/{account_id}/invites",
+   "path_params": [
+    "account_id"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/accounts/{account_id}/invites/request",
+   "path_params": [
+    "account_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/accounts/{account_id}/remaining_balance",
+   "path_params": [
+    "account_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/accounts/{account_id}/settings",
+   "path_params": [
+    "account_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/accounts/{account_id}/spend-controls/current-user/monthly-usage",
+   "path_params": [
+    "account_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/accounts/{account_id}/teams",
+   "path_params": [
+    "account_id"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/accounts/{account_id}/teams",
+   "path_params": [
+    "account_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/accounts/{account_id}/teams/avatars",
+   "path_params": [
+    "account_id"
+   ]
+  },
+  {
+   "method": "DELETE",
+   "path": "/backend-api/accounts/{account_id}/teams/{team_id}",
+   "path_params": [
+    "account_id",
+    "team_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/accounts/{account_id}/teams/{team_id}",
+   "path_params": [
+    "account_id",
+    "team_id"
+   ]
+  },
+  {
+   "method": "PATCH",
+   "path": "/backend-api/accounts/{account_id}/teams/{team_id}",
+   "path_params": [
+    "account_id",
+    "team_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/accounts/{account_id}/teams/{team_id}/activities",
+   "path_params": [
+    "account_id",
+    "team_id"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/accounts/{account_id}/teams/{team_id}/dots",
+   "path_params": [
+    "account_id",
+    "team_id"
+   ]
+  },
+  {
+   "method": "DELETE",
+   "path": "/backend-api/accounts/{account_id}/teams/{team_id}/members",
+   "path_params": [
+    "account_id",
+    "team_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/accounts/{account_id}/teams/{team_id}/members",
+   "path_params": [
+    "account_id",
+    "team_id"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/accounts/{account_id}/teams/{team_id}/members/batch",
+   "path_params": [
+    "account_id",
+    "team_id"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/accounts/{account_id}/usage_requests",
+   "path_params": [
+    "account_id"
+   ]
+  },
+  {
+   "method": "PATCH",
+   "path": "/backend-api/accounts/{account_id}/users/{user_id}",
+   "path_params": [
+    "account_id",
+    "user_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/accounts/{account_id}/users/{user_id}/onboarding_information",
+   "path_params": [
+    "account_id",
+    "user_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/accounts/{account_id}/workspace_admin_requests",
+   "path_params": [
+    "account_id"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/accounts/{account_id}/workspace_admin_requests",
+   "path_params": [
+    "account_id"
+   ]
+  },
+  {
+   "method": "PATCH",
+   "path": "/backend-api/accounts/{account_id}/workspace_admin_requests/{request_id}",
+   "path_params": [
+    "account_id",
+    "request_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/accounts/{account_id}/workspace_policy",
+   "path_params": [
+    "account_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/accounts/{account_id}/workspace_policy/acknowledge",
+   "path_params": [
+    "account_id"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/accounts/{account_id}/workspace_policy/acknowledge",
+   "path_params": [
+    "account_id"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/admin-requests",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/ads-manager/sidebar/impression",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/ads-manager/sidebar/open",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/ads-manager/sidebar/opportunity",
+   "path_params": []
+  },
+  {
+   "method": "DELETE",
+   "path": "/backend-api/aeon-messaging/phone",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/aeon-messaging/phone",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/aeon-messaging/phone",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/aeon-messaging/phone/verify",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/aeon-messaging/texting/activate",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/aip/connectors/batch",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/aip/connectors/github/has_installations",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/aip/connectors/links/api_key",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/aip/connectors/links/list_accessible",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/aip/connectors/links/noauth",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/aip/connectors/links/oauth",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/aip/connectors/links/oauth/callback",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/aip/connectors/links/oauth/reauth",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/aip/connectors/mcp/refresh_actions",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/aip/connectors/service_accounts/links/api_key",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/aip/connectors/service_accounts/links/noauth",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/aip/connectors/service_accounts/links/oauth",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/aip/connectors/{connector_id}",
+   "path_params": [
+    "connector_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/aip/connectors/{connector_id}/link",
+   "path_params": [
+    "connector_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/aip/connectors/{connector_id}/mfa_requirement",
+   "path_params": [
+    "connector_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/aip/connectors/{connector_id}/tos",
+   "path_params": [
+    "connector_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/aip/first-party/eligibility",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/aip/ledger/credit/connection",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/aip/ledger/payroll/connection",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/aip/workspace/connector-recommendation",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/aip/workspace/connector-stats",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/automation/{automation_id}",
+   "path_params": [
+    "automation_id"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/automation/{automation_id}/run",
+   "path_params": [
+    "automation_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/automation/{automation_id}/run/{idempotency_key}",
+   "path_params": [
+    "automation_id",
+    "idempotency_key"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/automation/{automation_id}/runs",
+   "path_params": [
+    "automation_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/automation/{automation_id}/runs/latest",
+   "path_params": [
+    "automation_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/automation/{automation_id}/runs/{run_id}",
+   "path_params": [
+    "automation_id",
+    "run_id"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/automation/{automation_id}/runs/{run_id}/read",
+   "path_params": [
+    "automation_id",
+    "run_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/automations",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/automations/remove",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/automations/save",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/automations/set_status",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/bazaar/event",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/bazaar/signal-event",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/beacons/home",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/beacons_v2",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/buying-advisor/session",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/celsius/ws/user",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/chat/frontend/v1/business-profiles",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/chat/frontend/v1/business-profiles/presence",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/checkout_pricing_config/configs/{country_code}",
+   "path_params": [
+    "country_code"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/cloud-aeons/handoff/draft",
+   "path_params": []
+  },
+  {
+   "method": "PUT",
+   "path": "/backend-api/cloud-aeons/primary",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/codex-app-server/prediction",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/codex/notification/subscriptions",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/codex/sites/access",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/college-plan",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/college-plan/availability",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/college-plan/initialize",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/college-plan/profile",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/composer/items",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/conversation/business-agent-native/init",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/conversation/experimental/generate_entity_autocompletions",
+   "path_params": []
+  },
+  {
+   "method": "DELETE",
+   "path": "/backend-api/conversation/id/{conversation_id}",
+   "path_params": [
+    "conversation_id"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/conversation/id/{conversation_id}/rename",
+   "path_params": [
+    "conversation_id"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/conversation/init",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/conversation/message/code-blocks",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/conversation/message/writing-blocks",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/conversation/new_branch",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/conversation/{conversation_id}",
+   "path_params": [
+    "conversation_id"
+   ]
+  },
+  {
+   "method": "PATCH",
+   "path": "/backend-api/conversation/{conversation_id}",
+   "path_params": [
+    "conversation_id"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/conversation/{conversation_id}/async-status",
+   "path_params": [
+    "conversation_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/conversation/{conversation_id}/interpreter/download",
+   "path_params": [
+    "conversation_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/conversation/{conversation_id}/messages/{message_id}/existence",
+   "path_params": [
+    "conversation_id",
+    "message_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/conversation/{conversation_id}/messages/{prompt_id}/edit-revision",
+   "path_params": [
+    "conversation_id",
+    "prompt_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/conversation/{conversation_id}/stream_status",
+   "path_params": [
+    "conversation_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/conversation/{id}/attachment/{file_id}/download",
+   "path_params": [
+    "id",
+    "file_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/conversations",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/conversations/batch",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/conversations/search",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/conversations/{conversation_id}",
+   "path_params": [
+    "conversation_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/conversations/{conversation_id}/files",
+   "path_params": [
+    "conversation_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/conversations/{conversation_id}/messages",
+   "path_params": [
+    "conversation_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/dictation/custom_dictionary",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/dictation/custom_dictionary/words",
+   "path_params": []
+  },
+  {
+   "method": "DELETE",
+   "path": "/backend-api/dictation/custom_dictionary/words/{word_id}",
+   "path_params": [
+    "word_id"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/ecosystem/call_mcp",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/ecosystem/launch_widget",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/ecosystem/launcher/bootstrap",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/ecosystem/url_safe",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/ecosystem/widget",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/ecosystem/widget_close",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/ecosystem/widget_state",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/f/conversation/prepare",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/f/steer_turn",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/files",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/files/download/{file_id}",
+   "path_params": [
+    "file_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/files/drive/entries/{entry_id}/shares",
+   "path_params": [
+    "entry_id"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/files/drive/entries/{entry_id}/shares",
+   "path_params": [
+    "entry_id"
+   ]
+  },
+  {
+   "method": "DELETE",
+   "path": "/backend-api/files/drive/entries/{entry_id}/shares/{share_id}",
+   "path_params": [
+    "entry_id",
+    "share_id"
+   ]
+  },
+  {
+   "method": "PATCH",
+   "path": "/backend-api/files/drive/entries/{entry_id}/shares/{share_id}",
+   "path_params": [
+    "entry_id",
+    "share_id"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/files/library",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/files/library/directories/path",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/files/library/files/{library_file_id}",
+   "path_params": [
+    "library_file_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/files/library/files/{library_file_id}/content_url",
+   "path_params": [
+    "library_file_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/files/library/files/{library_file_id}/download_url",
+   "path_params": [
+    "library_file_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/files/library/files/{library_file_id}/node",
+   "path_params": [
+    "library_file_id"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/files/library/files/{library_file_id}/restore",
+   "path_params": [
+    "library_file_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/files/library/files/{library_file_id}/thumbnail",
+   "path_params": [
+    "library_file_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/files/library/files/{library_file_id}/versions",
+   "path_params": [
+    "library_file_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/files/library/mounted/capabilities",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/files/library/mounted/capabilities/onedrive",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/files/library/mounted/dropbox/preview",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/files/library/mounted/dropbox/resolve_file_url",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/files/library/mounted/materialize",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/files/library/mounted/search",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/files/library/mounted/search/cache",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/files/library/mounted/sharepoint/preview",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/files/library/mounted/sharepoint/resolve_file_url",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/files/library/mounted/{provider_key}/file_metadata",
+   "path_params": [
+    "provider_key"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/files/library/nodes",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/files/library/recents",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/files/library/reference-images",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/files/library/shared/search",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/files/library/site-metadata",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/files/library/storage/usage",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/files/upload_reservations",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/files/{file_id}/simple",
+   "path_params": [
+    "file_id"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/files/{file_id}/uploaded",
+   "path_params": [
+    "file_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/flora/browser/preview/startup",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/gizmos/bootstrap",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/gizmos/business-agents/disclosures/viewed",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/gizmos/business-agents/{business_agent_id}/conversation-starter",
+   "path_params": [
+    "business_agent_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/gizmos/firstparty/sidebar",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/gizmos/snorlax/decline",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/gizmos/snorlax/join",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/gizmos/snorlax/sidebar",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/gizmos/{gizmo_id_or_short_url}",
+   "path_params": [
+    "gizmo_id_or_short_url"
+   ]
+  },
+  {
+   "method": "DELETE",
+   "path": "/backend-api/gizmos/{gizmo_id}",
+   "path_params": [
+    "gizmo_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/gizmos/{gizmo_id}/conversations",
+   "path_params": [
+    "gizmo_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/gizmos/{gizmo_id}/migrate/plugin",
+   "path_params": [
+    "gizmo_id"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/global/search",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/hermes/agent/{agent_id}/system-hint",
+   "path_params": [
+    "agent_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/incentives/claims",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/incentives/{campaign_id}",
+   "path_params": [
+    "campaign_id"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/incentives/{campaign_id}/enroll",
+   "path_params": [
+    "campaign_id"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/lat/retrieval",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/learning-hub/active-session",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/legalapi/enabled",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/me",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/memories",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/memories/about_you/summary/cache/delete",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/messaging/dots/{dot_id}/dm",
+   "path_params": [
+    "dot_id"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/messaging/rooms/{room_id}/read",
+   "path_params": [
+    "room_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/models",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/notifications/settings",
+   "path_params": []
+  },
+  {
+   "method": "PATCH",
+   "path": "/backend-api/notifications/settings",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/pages",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/pages",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/pages/archived",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/pages/archived/metadata",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/pages/bulk-delete-operations",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/pages/bulk-delete-operations/{operation_id}",
+   "path_params": [
+    "operation_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/pages/child-hints",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/pages/creation-capabilities",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/pages/from-response",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/pages/metadata/batch",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/pages/product-access",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/pages/sharing/recipients/recent",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/pages/workspace-recents",
+   "path_params": []
+  },
+  {
+   "method": "PATCH",
+   "path": "/backend-api/pages/workspace-recents",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/pages/workspace-recents",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/pages/{page_id}",
+   "path_params": [
+    "page_id"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/pages/{page_id}/archive",
+   "path_params": [
+    "page_id"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/pages/{page_id}/archive-operation",
+   "path_params": [
+    "page_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/pages/{page_id}/archive-status",
+   "path_params": [
+    "page_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/pages/{page_id}/chats",
+   "path_params": [
+    "page_id"
+   ]
+  },
+  {
+   "method": "PUT",
+   "path": "/backend-api/pages/{page_id}/chats/default",
+   "path_params": [
+    "page_id"
+   ]
+  },
+  {
+   "method": "PATCH",
+   "path": "/backend-api/pages/{page_id}/metadata",
+   "path_params": [
+    "page_id"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/pages/{page_id}/personal-move-admission",
+   "path_params": [
+    "page_id"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/pages/{page_id}/realtime-token",
+   "path_params": [
+    "page_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/pages/{page_id}/shares",
+   "path_params": [
+    "page_id"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/pages/{page_id}/shares",
+   "path_params": [
+    "page_id"
+   ]
+  },
+  {
+   "method": "DELETE",
+   "path": "/backend-api/pages/{page_id}/shares/{share_id}",
+   "path_params": [
+    "page_id",
+    "share_id"
+   ]
+  },
+  {
+   "method": "PATCH",
+   "path": "/backend-api/pages/{page_id}/shares/{share_id}",
+   "path_params": [
+    "page_id",
+    "share_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/pages/{page_id}/versions",
+   "path_params": [
+    "page_id"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/paragen_submission",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/password-managers/1password",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/payments/checkout",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/payments/checkout/{processor_entity}/{checkout_session_id}",
+   "path_params": [
+    "processor_entity",
+    "checkout_session_id"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/payments/payment_method",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/payments/payment_methods",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/pets",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/pins",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/pins/content",
+   "path_params": []
+  },
+  {
+   "method": "DELETE",
+   "path": "/backend-api/pins/pages/{page_id}",
+   "path_params": [
+    "page_id"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/pins/pages/{page_id}",
+   "path_params": [
+    "page_id"
+   ]
+  },
+  {
+   "method": "DELETE",
+   "path": "/backend-api/pins/{item_type}/{item_id}",
+   "path_params": [
+    "item_type",
+    "item_id"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/pins/{item_type}/{item_id}",
+   "path_params": [
+    "item_type",
+    "item_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/plugins/{plugin_id}/instances",
+   "path_params": [
+    "plugin_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/profiles/me",
+   "path_params": []
+  },
+  {
+   "method": "PATCH",
+   "path": "/backend-api/profiles/me",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/profiles/me/page",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/profiles/me/stats/streak",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/profiles/me/sticker-layout",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/profiles/{username}/page",
+   "path_params": [
+    "username"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/profiles/{username}/sticker-layout",
+   "path_params": [
+    "username"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/projects/conversation-memberships",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/projects/hidden",
+   "path_params": []
+  },
+  {
+   "method": "PATCH",
+   "path": "/backend-api/projects/{project_id}",
+   "path_params": [
+    "project_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/projects/{project_id}/environment_paths",
+   "path_params": [
+    "project_id"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/projects/{project_id}/files",
+   "path_params": [
+    "project_id"
+   ]
+  },
+  {
+   "method": "DELETE",
+   "path": "/backend-api/projects/{project_id}/files/{file_id}",
+   "path_params": [
+    "project_id",
+    "file_id"
+   ]
+  },
+  {
+   "method": "PUT",
+   "path": "/backend-api/projects/{project_id}/hidden",
+   "path_params": [
+    "project_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/promo_campaign/check_coupon",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/ps/apps/batch",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/ps/connectors/by-template",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/ps/plugins/batch",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/ps/plugins/canonical-app/{app_id}",
+   "path_params": [
+    "app_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/ps/plugins/home",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/ps/plugins/installed",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/ps/plugins/workspace/template-instances",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/ps/plugins/{plugin_id}",
+   "path_params": [
+    "plugin_id"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/ps/plugins/{plugin_id}/enable",
+   "path_params": [
+    "plugin_id"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/ps/plugins/{plugin_id}/uninstall",
+   "path_params": [
+    "plugin_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/ps/v2/connectors/{connector_id}/auth_methods",
+   "path_params": [
+    "connector_id"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/ps/v2/links/credentials",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/record/calendar/agenda",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/record/hosted-meetings/active",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/record/hosted-meetings/{session_id}",
+   "path_params": [
+    "session_id"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/record/hosted-meetings/{session_id}/cancel",
+   "path_params": [
+    "session_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/record/settings/preferences",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/referrals/invite/eligibility",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/referrals/invite/tracking",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/referrals/workspace/domain-members/invite",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/saved-credentials",
+   "path_params": []
+  },
+  {
+   "method": "DELETE",
+   "path": "/backend-api/saved-credentials/{credential_id}",
+   "path_params": [
+    "credential_id"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/sectioned-conversations/{id}/on-section-complete",
+   "path_params": [
+    "id"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/sentinel/chat-requirements/finalize",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/sentinel/chat-requirements/prepare",
+   "path_params": []
+  },
+  {
+   "method": "PATCH",
+   "path": "/backend-api/settings/account_user_setting",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/settings/announcement_viewed",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/settings/is_adult",
+   "path_params": []
+  },
+  {
+   "method": "PATCH",
+   "path": "/backend-api/settings/user_last_used_model_config",
+   "path_params": []
+  },
+  {
+   "method": "PATCH",
+   "path": "/backend-api/settings/user_tpp_last_used_model_config",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/settings/voices",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/share/create",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/share/post",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/share/post/link",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/share/v2/create",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/share/{shared_conversation_id}",
+   "path_params": [
+    "shared_conversation_id"
+   ]
+  },
+  {
+   "method": "PATCH",
+   "path": "/backend-api/share/{shared_conversation_id}",
+   "path_params": [
+    "shared_conversation_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/share/{shared_conversation_id}/file/{file_id}",
+   "path_params": [
+    "shared_conversation_id",
+    "file_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/share/{shared_conversation_id}/file_from_message/{message_id}",
+   "path_params": [
+    "shared_conversation_id",
+    "message_id"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/sidebar/conversation_context_citation_feedback",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/spaces/policy",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/spaces/v2",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/spaces/v2",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/spaces/v2/{space_id}",
+   "path_params": [
+    "space_id"
+   ]
+  },
+  {
+   "method": "PATCH",
+   "path": "/backend-api/spaces/v2/{space_id}/appearance",
+   "path_params": [
+    "space_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/spaces/v2/{space_id}/share-submissions/{submission_id}",
+   "path_params": [
+    "space_id",
+    "submission_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/spaces/v2/{space_id}/shares",
+   "path_params": [
+    "space_id"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/spaces/v2/{space_id}/shares",
+   "path_params": [
+    "space_id"
+   ]
+  },
+  {
+   "method": "DELETE",
+   "path": "/backend-api/spaces/v2/{space_id}/shares/{share_id}",
+   "path_params": [
+    "space_id",
+    "share_id"
+   ]
+  },
+  {
+   "method": "PATCH",
+   "path": "/backend-api/spaces/v2/{space_id}/shares/{share_id}",
+   "path_params": [
+    "space_id",
+    "share_id"
+   ]
+  },
+  {
+   "method": "DELETE",
+   "path": "/backend-api/spaces/{space_id}",
+   "path_params": [
+    "space_id"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/spaces/{space_id}/archive",
+   "path_params": [
+    "space_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/spaces/{space_id}/archive-status",
+   "path_params": [
+    "space_id"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/spaces/{space_id}/archive/{operation_id}/retry",
+   "path_params": [
+    "space_id",
+    "operation_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/spaces/{space_id}/pages",
+   "path_params": [
+    "space_id"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/stop_conversation",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/subscriptions",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/subscriptions/auto_top_up/disable",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/subscriptions/auto_top_up/enable",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/subscriptions/auto_top_up/settings",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/subscriptions/auto_top_up/update",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/subscriptions/credits/discount-offer",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/subscriptions/update",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/subscriptions/update/cancel_pending",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/subscriptions/update/preview",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/system_hints",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/tbo",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/tbo/by-thread/{thread_id}",
+   "path_params": [
+    "thread_id"
+   ]
+  },
+  {
+   "method": "DELETE",
+   "path": "/backend-api/tbo/primary",
+   "path_params": []
+  },
+  {
+   "method": "PUT",
+   "path": "/backend-api/tbo/primary",
+   "path_params": []
+  },
+  {
+   "method": "DELETE",
+   "path": "/backend-api/tbo/{tbo_id}",
+   "path_params": [
+    "tbo_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/tbo/{tbo_id}",
+   "path_params": [
+    "tbo_id"
+   ]
+  },
+  {
+   "method": "PATCH",
+   "path": "/backend-api/tbo/{tbo_id}",
+   "path_params": [
+    "tbo_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/tbo/{tbo_id}/channels/phone",
+   "path_params": [
+    "tbo_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/tbo/{tbo_id}/channels/slack",
+   "path_params": [
+    "tbo_id"
+   ]
+  },
+  {
+   "method": "PATCH",
+   "path": "/backend-api/tbo/{tbo_id}/channels/slack",
+   "path_params": [
+    "tbo_id"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/tbo/{tbo_id}/channels/slack",
+   "path_params": [
+    "tbo_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/tbo/{tbo_id}/channels/slack/access",
+   "path_params": [
+    "tbo_id"
+   ]
+  },
+  {
+   "method": "PATCH",
+   "path": "/backend-api/tbo/{tbo_id}/channels/slack/access",
+   "path_params": [
+    "tbo_id"
+   ]
+  },
+  {
+   "method": "DELETE",
+   "path": "/backend-api/tbo/{tbo_id}/channels/slack/{binding_id}",
+   "path_params": [
+    "tbo_id",
+    "binding_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/tbo/{tbo_id}/computers",
+   "path_params": [
+    "tbo_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/tbo/{tbo_id}/pet/download",
+   "path_params": [
+    "tbo_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/tbo/{tbo_id}/root-thread",
+   "path_params": [
+    "tbo_id"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/tbo/{tbo_id}/runtime/pause",
+   "path_params": [
+    "tbo_id"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/tbo/{tbo_id}/runtime/resume",
+   "path_params": [
+    "tbo_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/tbo/{tbo_id}/shares/me",
+   "path_params": [
+    "tbo_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/tbo/{tbo_id}/threads",
+   "path_params": [
+    "tbo_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/tpp/default-tab-recommendation",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/tpp/models/",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/unified_user_signals",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/user_granular_consent",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/user_granular_consent",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/user_segments",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/user_system_messages",
+   "path_params": []
+  },
+  {
+   "method": "PATCH",
+   "path": "/backend-api/user_system_messages",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/websites",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/websites/access",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/websites/pinned",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/websites/shared",
+   "path_params": []
+  },
+  {
+   "method": "DELETE",
+   "path": "/backend-api/websites/{project_id}",
+   "path_params": [
+    "project_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/websites/{project_id}",
+   "path_params": [
+    "project_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/websites/{project_id}/custom_domains",
+   "path_params": [
+    "project_id"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/websites/{project_id}/custom_domains",
+   "path_params": [
+    "project_id"
+   ]
+  },
+  {
+   "method": "DELETE",
+   "path": "/backend-api/websites/{project_id}/custom_domains/{custom_domain_id}",
+   "path_params": [
+    "project_id",
+    "custom_domain_id"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/websites/{project_id}/custom_domains/{custom_domain_id}/refresh",
+   "path_params": [
+    "project_id",
+    "custom_domain_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/websites/{project_id}/environment",
+   "path_params": [
+    "project_id"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/websites/{project_id}/environment",
+   "path_params": [
+    "project_id"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/websites/{project_id}/metadata",
+   "path_params": [
+    "project_id"
+   ]
+  },
+  {
+   "method": "DELETE",
+   "path": "/backend-api/websites/{project_id}/pin",
+   "path_params": [
+    "project_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/websites/{project_id}/pin",
+   "path_params": [
+    "project_id"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/websites/{project_id}/pin",
+   "path_params": [
+    "project_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/websites/{project_id}/preferred_live_url",
+   "path_params": [
+    "project_id"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/websites/{project_id}/slug/availability",
+   "path_params": [
+    "project_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/wham/accounts/check",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/wham/config/model-policy/evaluate",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/wham/environments",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/wham/environments",
+   "path_params": []
+  },
+  {
+   "method": "PATCH",
+   "path": "/backend-api/wham/environments/{environment_id}",
+   "path_params": [
+    "environment_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/wham/environments/{environment_id}/with-creator-and-machine",
+   "path_params": [
+    "environment_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/wham/finance/eligibility",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/wham/github/connections",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/wham/github/installations/v2",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/wham/github/list-repositories",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/wham/github/operations/account",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/wham/github/operations/gh-pr-apply-suggestions",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/wham/github/operations/gh-pr-body",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/wham/github/operations/gh-pr-comment",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/wham/github/operations/gh-pr-comment-update",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/wham/github/operations/gh-pr-diff",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/wham/github/operations/gh-pr-discussion",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/wham/github/operations/gh-pr-merge",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/wham/github/operations/gh-pr-metadata",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/wham/github/operations/gh-pr-metadata-v2",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/wham/github/operations/gh-pr-reaction-update",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/wham/github/operations/gh-pr-reactions",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/wham/github/operations/gh-pr-review-snapshot",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/wham/github/operations/gh-pr-review-thread-update",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/wham/github/operations/gh-pr-reviews",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/wham/github/operations/gh-pr-revision-diff",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/wham/github/operations/gh-pr-revision-file",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/wham/github/operations/gh-pr-search",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/wham/github/operations/gh-pr-stack",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/wham/github/operations/gh-pr-submit-review",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/wham/github/operations/gh-pr-update",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/wham/github/operations/gh-user-search",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/wham/github/operations/initial-detail",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/wham/github/operations/read-media",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/wham/github/operations/summaries",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/wham/github/repositories/search",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/wham/github/repositories/v2/{installation_id}",
+   "path_params": [
+    "installation_id"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/wham/gitlab/operations/read-diff",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/wham/gitlab/operations/read-pull-request",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/wham/gitlab/operations/read-reviewers",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/wham/machines",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/wham/onboarding/context",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/wham/profiles/me",
+   "path_params": []
+  },
+  {
+   "method": "PATCH",
+   "path": "/backend-api/wham/profiles/me",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/wham/profiles/me/photo",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/wham/profiles/username/check",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/wham/rate-limit-reset-credits",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/wham/rate-limit-reset-credits/consume",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/wham/remote/control/client/enroll/finish",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/wham/remote/control/client/enroll/start",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/wham/remote/control/client/pair",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/wham/remote/control/client/refresh/finish",
+   "path_params": []
+  },
+  {
+   "method": "POST",
+   "path": "/backend-api/wham/remote/control/client/refresh/start",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/wham/remote/control/clients",
+   "path_params": []
+  },
+  {
+   "method": "DELETE",
+   "path": "/backend-api/wham/remote/control/clients/{client_id}",
+   "path_params": [
+    "client_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/wham/remote/control/clients/{client_id}/environments",
+   "path_params": [
+    "client_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/wham/remote/control/environments",
+   "path_params": []
+  },
+  {
+   "method": "DELETE",
+   "path": "/backend-api/wham/remote/control/environments/{env_id}",
+   "path_params": [
+    "env_id"
+   ]
+  },
+  {
+   "method": "PATCH",
+   "path": "/backend-api/wham/remote/control/environments/{env_id}",
+   "path_params": [
+    "env_id"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/wham/remote/control/mfa_requirement",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/wham/task_suggestions/github/user_handle",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/wham/usage",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/wham/work/settings",
+   "path_params": []
+  },
+  {
+   "method": "PATCH",
+   "path": "/backend-api/wham/work/settings",
+   "path_params": []
+  },
+  {
+   "method": "GET",
+   "path": "/backend-api/wham/workspace-messages",
+   "path_params": []
+  }
+ ]
+}

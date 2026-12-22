@@ -24,6 +24,20 @@ python chatgpt.py "Hello, ChatGPT!"
 
 OpenAI's policy prevents programmatic access to the free web version. The `--login` flow opens a real browser where Turnstile auto-resolves, saving the clearance to disk.
 
+## HTTP backend (direct /backend-api/, mapped 2026-12-23)
+
+```bash
+python chatgpt.py --import-cookies jar.txt   # session cookies you exported
+python chatgpt.py --doctor                   # session + models classification
+python chatgpt.py --http "Hello"             # direct API chat (SSE)
+python chatgpt.py --models / --list
+python chatgpt.py actions --search conversation   # 426-operation catalog
+python chatgpt.py call automations
+python chatgpt.py whoami
+```
+
+See `docs/BACKEND.md` for the backend map and verification status.
+
 ## Features
 
 - **Zero API cost** — uses your Chrome browser session
