@@ -240,6 +240,8 @@ def classify_http_error(status, text=""):
     if status == 403 and ("cloudflare" in low or "challenge" in low
                           or "just a moment" in low):
         return "bot-blocked"
+    if "unusual activity" in low:
+        return "unusual-activity"
     if status == 403:
         return "forbidden"
     if status == 404:
@@ -282,7 +284,12 @@ def parse_cookie_jar(text):
         for pair in line.split(";"):
             if "=" in pair:
                 k, v = pair.split("=", 1)
-                cookies[k.strip()] = v.strip()
+                k = k.strip()
+                # Repair export-mangled names (leading __ dropped by
+                # notes/clipboard round-trips, seen live 2026-12-23).
+                if k.startswith("Secure-next-auth."):
+                    k = "__" + k
+                cookies[k] = v.strip()
     return cookies
 
 def save_auth_cookies(cookies):
@@ -608,6 +615,18 @@ def run_catalog_command(argv):
                 result = {"authenticated": bool(sess.get("accessToken")),
                           "email": user.get("email"),
                           "name": user.get("name")}
+                if not result["authenticated"]:
+                    # Cookie auth can work on /backend-api/* even when
+                    # /api/auth/session returns {} (seen live 2026-12-23).
+                    try:
+                        me = client.request_json("GET", "/backend-api/me")
+                        if me.get("email"):
+                            result = {"authenticated": True,
+                                      "email": me.get("email"),
+                                      "name": me.get("name"),
+                                      "via": "/backend-api/me"}
+                    except ChatGPTHTTPError:
+                        pass
             else:
                 entry = find_operation(catalog, SHORTCUTS[cmd])
                 result = call_entry(client, entry, params, query, body, yes)
@@ -661,6 +680,13 @@ def main():
                            k.startswith("__Secure-next-auth.session-token")
                            for k in client.cookies),
                        "authenticated": bool(sess.get("accessToken"))}
+                if not out["authenticated"]:
+                    try:
+                        me = client.request_json("GET", "/backend-api/me")
+                        out["authenticated"] = bool(me.get("email"))
+                        out["auth_via"] = "/backend-api/me"
+                    except ChatGPTHTTPError as e:
+                        out["auth_err"] = e.code
                 try:
                     m = client.models()
                     out["models_ok"] = True

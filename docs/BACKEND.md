@@ -44,5 +44,13 @@ require `--yes`. Browser (Playwright) mode remains available.
 
 Mock-dispatch of all 426 catalog operations (method + substituted path
 verified), suite 9/9, fresh-home smoke, live unauthenticated boundary
-above. Authenticated chat/list verification still needs a session
-cookie jar exported by the account owner.
+above. Authenticated test 2026-12-23 with the owner's phone-extracted jar
+(WebAPI Chat v1.11, session-token chunks + __cf_bm + oai-did, no
+cf_clearance in jar): /api/auth/session returned {}, /backend-api/me
+returned the guest shape (empty email), models/conversations guest
+answers, automations 401, chat 403 "Unusual activity has been
+detected from your device" (classified `unusual-activity`). So the
+phone jar does not drive the backend from another machine's egress
+— same result as Gemini/Claude; Grok remains the exception. In-app
+generation on the phone is the remaining verification leg. Jar and
+isolated auth deleted after the test.

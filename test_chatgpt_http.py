@@ -49,11 +49,20 @@ class TestParse(unittest.TestCase):
         self.assertEqual(chatgpt.parse_conversation_sse(sse),
                          ("Hello", "c1", "m1"))
 
+    def test_cookie_name_repair(self):
+        c = chatgpt.parse_cookie_jar(
+            "Secure-next-auth.session-token.0=AAA; "
+            "__Secure-next-auth.session-token.1=BBB")
+        self.assertIn("__Secure-next-auth.session-token.0", c)
+
     def test_classify(self):
         self.assertEqual(chatgpt.classify_http_error(401), "auth-expired")
         self.assertEqual(chatgpt.classify_http_error(403, "Cloudflare"),
                          "bot-blocked")
         self.assertEqual(chatgpt.classify_http_error(429), "rate-limited")
+        self.assertEqual(chatgpt.classify_http_error(
+            403, "Unusual activity has been detected"),
+            "unusual-activity")
 
 
 class TestCatalog(unittest.TestCase):
